@@ -2,7 +2,7 @@
   * Aparentar ser profesional. 
     * Nunca dar la impresión de tu trabajo no es profesional. Por ejemplo, si algo falla (presentación, demo, resultados, etc.), evitar chascarrillos del tipo "Esto tenía que pasar", "al principio nunca funciona", etc. Se aconseja decir, "hay un problema técnico que se solucionara en breve", "lamentablemente ha habido un problema, pero os mostraré un vídeo", etc.
   * No enfrentarse al tribunal y aparentar buena disposición ante preguntas y críticas.
-    * Un error típico es enfrentarte al tribunal cuando este cuestiona tu trabajo en el turno de preguntas. O incluso, defender tu trabajo a capa y espada, afirmando que es perfecto y lo mejor que se ha salido de la universidad, Tengas la percepción o no de que tienes la razón, se (socialmente) inteligente, contesta pausado, asumiendo que lo que dice el tribunal, para luego desviar la pregunta y hacer aclaraciones. Además, no es baja la probabilidad que el tribunal tenga más razón de la que crees. Ejemplo:
+    * Un error típico es enfrentarte al tribunal cuando este cuestiona tu trabajo en el turno de preguntas. O incluso, defender tu trabajo a capa y espada, afirmando que es perfecto y lo mejor que se ha salido de la universidad, Tengas la percepción o no de que tienes la razón, se (socialmente) inteligente, contesta pausado, asumiendo que lo que dice el tribunal, para luego desviar la pregunta y hacer aclaraciones. Además, no es baja la probabilidad de que el tribunal tenga más razón de la que crees. Ejemplo:
      * Tribunal: 
        * "Me parece que su trabajo tiene un grave problema con ...", "No creo que su trabajo funciones en situaciones de ...", 
        * "Cree que su trabajo puede ser mejorado o pueden existir trabajos mejores ..."
