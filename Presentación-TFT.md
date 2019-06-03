@@ -15,9 +15,11 @@
     * Por ejemplo y en línea con el anterior punto, incluye alguna imagen o palabra resaltada que te indique rápidamente de lo que tienes que hablar por cada transparencia.
   * Hablar pausado, enfatizar.
     * Más vale contar la mitad de lo que tenías pensado, que parecer una locomotora sin frenos.
-Recurso ante el olvido: resumen de lo "anterior".
+  * Recursos ante olvidos / bloqueos:
+    * Resume lo que estabas contando para darte tiempo a recordar / reaccionar.
+    * Si se te ha olvidado algo en una transparencia anterior, no vuelvas a ella. Si realmente es importante, saldrá de forma natural en otra transparencia relacionada y lo podrás contar en ese momento. Ten en cuenta, además, que tu percepción de lo que tienes que contar y la del tribunal es diferente. Lo que a ti te puede parecer muy importante, puede ser irrelavante para ellos. Y siempre quedará el turno de preguntas para aclaraciones.
   * La presentación es para el tribunal, no para el público.
     * La presntación la debe entender el tribunal, no hagas un presentación de muy alto nivel pensando que el público (familia y amigos) no entendería una presentación técnica.
   * No comentar el índice.
-    * Inclúyelo para las personas que lean tu presentación en un futuro, pero no emplees ni 15 segundos en comentarlo dado el escado tiempo que tienes.
+    * Inclúyelo para las futuras personas que lean tu presentación, pero no emplees ni 15 segundos en comentarlo, dado el escaso tiempo que tienes.
 * [Ejemplos de presentaciones](https://lima.gti.ssr.upm.es/index.php/s/CWUghpH2Zf4ph4h)
