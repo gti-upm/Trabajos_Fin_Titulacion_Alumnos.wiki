@@ -79,10 +79,19 @@ __Índice__
     - Corrección: "a novel system is proposed..."
   - Ejemplo incorrecto: "these techniques will be applied in our problem".
     - Corrección: "these techniques will be applied in the present problem".
+  - Otros ejemplos incorrectos:
+    - ~~Desde mi conocimiento~~, apenas hay artículos científicos que estudien ... 
 - Empezar cada capítulo en una nueva página impar. Ver [Insertar salto de sección en página impar](#Insertar-salto-de-sección-en-página-impar).
 - Definir las siglas de un acrónimo la primera vez que aparecen.
   - Ejemplo: "...one that applies Singular Value Decomposition (SVD) to the dataset with...".
 - Si la memoria se escribe en español, evitar términos/palabras anglosajonas. Si a pesar de todo, se quiere usar una palabra inglesa (no se encuentra una traducción válida o no es muy usada en español), escribirla en cursiva o entre comillas.
+- En las citas bibliográficas, evitar hacer referencia explícita a la cirta:
+  - Ejemplo 1:
+    - Incorrecto: El término Deep Learning ha crecido de forma exponencial según [1] ...
+    - Correcto: El término Deep Learning ha crecido de forma exponencial [1] ...
+  - Ejemplo 2:
+    - Incorrecto: Como se indica en [2] debido al rápido crecimiento de algunas plataformas ...
+    - Correcto: Debido al rápido crecimiento de algunas plataformas [2] ...
 
 ## Títulos de sección o capítulos
 
@@ -112,7 +121,8 @@ __Índice__
 
 ## Bibliografía y citas bibliográficas
 
-* La bibliografía y las citas bibliográficas se deben crear mediante el procedimiento específico contemplado en Word, no manualmente. Ver por ejemplo: [Crear una bibliografía, citas y referencias]([https://support.office.com/es-es/article/crear-una-bibliograf%C3%ADa-citas-y-referencias-17686589-4824-4940-9c69-342c289fa2a5](https://support.office.com/es-es/article/crear-una-bibliografía-citas-y-referencias-17686589-4824-4940-9c69-342c289fa2a5)[https://support.office.com/es-es/article/crear-una-bibliograf%C3%ADa-citas-y-referencias-17686589-4824-4940-9c69-342c289fa2a5](https://support.office.com/es-es/article/crear-una-bibliografía-citas-y-referencias-17686589-4824-4940-9c69-342c289fa2a5)).
+* Leer la siguiente página web sobre [Citas y elaboración de bibliografía estilo IEEE](<https://biblioguias.uam.es/citar/estilo_ieee>).
+* En Word, la bibliografía y las citas bibliográficas se deben crear mediante el procedimiento específico, no manualmente. Ver por ejemplo: [Crear una bibliografía, citas y referencias]([https://support.office.com/es-es/article/crear-una-bibliograf%C3%ADa-citas-y-referencias-17686589-4824-4940-9c69-342c289fa2a5](https://support.office.com/es-es/article/crear-una-bibliografía-citas-y-referencias-17686589-4824-4940-9c69-342c289fa2a5)[https://support.office.com/es-es/article/crear-una-bibliograf%C3%ADa-citas-y-referencias-17686589-4824-4940-9c69-342c289fa2a5](https://support.office.com/es-es/article/crear-una-bibliografía-citas-y-referencias-17686589-4824-4940-9c69-342c289fa2a5)).
 
 ## Índice del documento, de figuras y tablas
 
@@ -151,6 +161,9 @@ __Índice__
   - Insertar--> Referencia cruzada.
 
 ![1558083144778](images/1558083144778.png)
+
+* Otros tutoriales:
+  * https://www.luciamonterorodriguez.com/referencias-cruzadas-para-imagenes-o-ilustraciones/
 
 ## Insertar salto de sección en página impar
 
