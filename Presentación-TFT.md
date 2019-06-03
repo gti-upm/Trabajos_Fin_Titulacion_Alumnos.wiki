@@ -12,12 +12,12 @@
   * Practicar la presentación especialmente a nivel de transparencia, no la presentación de seguido.
     * Intenta saber que decir en cada transparencia de forma individual, no como una secuencia robotizada de acciones. Por ejemplo, desordénate las trasparencias y apréndete que decir en cada una.
   * Las transparencias son para el ponente: adáptalas para tu beneficio (resaltar palabras, usar imágenes).
-    * Por ejemplo y en línea con el anterior punto, incluye alguna imagen o texto resaltado que te indique rápidamente de lo que tienes que hablar por cada transparencia.
-    * Hablar pausado, enfatizar.
-	* Más vale contar la mitad de lo que tenías pensado, que parecer una locomotora sin frenos.
+    * Por ejemplo y en línea con el anterior punto, incluye alguna imagen o palabra resaltada que te indique rápidamente de lo que tienes que hablar por cada transparencia.
+  * Hablar pausado, enfatizar.
+    * Más vale contar la mitad de lo que tenías pensado, que parecer una locomotora sin frenos.
 Recurso ante el olvido: resumen de lo "anterior".
-    * La presentación es para el tribunal, no para el público.
-	* La presntación la debe entender el tribunal, no hagas un presentación de muy alto nivel pensando que el público (familia y amigos) no entendería una presentación técnica.
+  * La presentación es para el tribunal, no para el público.
+    * La presntación la debe entender el tribunal, no hagas un presentación de muy alto nivel pensando que el público (familia y amigos) no entendería una presentación técnica.
   * No comentar el índice.
     * Inclúyelo para las personas que lean tu presentación en un futuro, pero no emplees ni 15 segundos en comentarlo dado el escado tiempo que tienes.
 * [Ejemplos de presentaciones](https://lima.gti.ssr.upm.es/index.php/s/CWUghpH2Zf4ph4h)
