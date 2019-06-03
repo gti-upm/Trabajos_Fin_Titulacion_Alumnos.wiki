@@ -10,7 +10,7 @@
        * "El tribunal ha hecho una excelente observación y si bien es verdad que bajo esas situaciones podría haber problemas, el sistema está pensado para funcionar principalmente en estas otras situaciones de interés / o dichas situaciones conflictivas no son muy comunes en la práctica", "Aprecio la observación del tribunal y la tendré en cuenta para el trabajo futuro, en cualquier caso me gustaría matizar que la gran ventaja del mi trabajo es..."
        * Existen trabajos muy competitivos e incluso mejores en ciertas situaciones, pero el trabajo desarrollado ha intentado solventar ciertos problemas que no contemplan los demás ...", "El trabajo siempre puede ser mejorado, pero dadas las limitaciones de tiempo, se ha intentado destacar en ..."
   * Practicar la presentación especialmente a nivel de transparencia, no la presentación de seguido.
-    * Intenta saber que decir en cada transparencia de forma individual, no como una secuencia robotizada de acciones. Por ejemplo, desordénate las trasparencia y apréndete que decir en cada una.
+    * Intenta saber que decir en cada transparencia de forma individual, no como una secuencia robotizada de acciones. Por ejemplo, desordénate las trasparencias y apréndete que decir en cada una.
   * Las transparencias son para el ponente: adáptalas para tu beneficio (resaltar palabras, usar imágenes).
     * Por ejemplo y en línea con el anterior punto, incluye alguna imagen o texto resaltado que te indique rápidamente de lo que tienes que hablar por cada transparencia.
     * Hablar pausado, enfatizar.
