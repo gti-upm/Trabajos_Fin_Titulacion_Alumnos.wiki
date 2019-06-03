@@ -29,9 +29,10 @@
 * No comentar el índice.
 
   * Inclúyelo para las futuras personas que lean tu presentación, pero no emplees ni 15 segundos en comentarlo, dado el escaso tiempo que tienes.
-* En las transparencias con resultados (imágenes o tablas), comentar lo más relevante a tu juicio.
+* En las transparencias con resultados (imágenes, vídeo o tablas), comentar lo más relevante a tu juicio.
   * No pensar que una imagen es auto-explicativa. Comenta en que se tiene que fijar el tribunal.
   * No pensar que una tabla de números / resultados se entiende por si sola. Comenta y explica una subselección de los mismos, no todos.
+  * Ídem con un vídeo, no quedarse callado, indicar / comentar en cada momento el vídeo.
 
 # Ejemplos de presentaciones
 
