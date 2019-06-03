@@ -1,6 +1,6 @@
 <h1>Redacción de documentos académicos y científicos</h1>
 
-__Índices__
+__Índice__
 
 - [Estructura de la memoria](#Estructura-de-la-memoria)
   - [Ejemplos de TFT](#Ejemplos-de-tft)
