@@ -104,11 +104,11 @@ __Índice__
   - Formatear el título de la figura/tabla como texto plano. Debe estar formateado como "Título".
   - Ejemplo con errores:
 
-  ![1558083662370](../../../../../OneDrive%20-%20Universidad%20Polit%C3%A9cnica%20de%20Madrid/_Escritorio-T/Docencia/TFT/Trabajos_Fin_Titulacion_Alumnos.wiki/images/1558083662370.png)
+  ![1558083662370](images/1558083662370.png)
 
   - Ejemplo sin errores:
 
-  ![1558083691227](../../../../../OneDrive%20-%20Universidad%20Polit%C3%A9cnica%20de%20Madrid/_Escritorio-T/Docencia/TFT/Trabajos_Fin_Titulacion_Alumnos.wiki/images/1558083691227.png)
+  ![1558083691227](images/1558083691227.png)
 
 ## Bibliografía y citas bibliográficas
 
@@ -124,15 +124,15 @@ __Índice__
 
 - Seleccionar el texto del título de sección / capítulo.
 
-![1558096764129](../../../../../OneDrive%20-%20Universidad%20Polit%C3%A9cnica%20de%20Madrid/_Escritorio-T/Docencia/TFT/Trabajos_Fin_Titulacion_Alumnos.wiki/images/1558096764129.png)
+![1558096764129](images/1558096764129.png)
 
 - Aplicar formato "Título".
 
-![1558096863179](../../../../../OneDrive%20-%20Universidad%20Polit%C3%A9cnica%20de%20Madrid/_Escritorio-T/Docencia/TFT/Trabajos_Fin_Titulacion_Alumnos.wiki/images/1558096863179.png)
+![1558096863179](images/1558096863179.png)
 
 - Aplicar formato de lista jerárquica.
 
-![1558096969818](../../../../../OneDrive%20-%20Universidad%20Polit%C3%A9cnica%20de%20Madrid/_Escritorio-T/Docencia/TFT/Trabajos_Fin_Titulacion_Alumnos.wiki/images/1558096969818.png)
+![1558096969818](images/1558096969818.png)
 
 ## Cómo referenciar figuras y tablas en Word
 
@@ -140,22 +140,22 @@ __Índice__
 
   - Click derecho ratón sobre la image/tabla-->Insertar título.
 
-  ![1558083336117](../../../../../OneDrive%20-%20Universidad%20Polit%C3%A9cnica%20de%20Madrid/_Escritorio-T/Docencia/TFT/Trabajos_Fin_Titulacion_Alumnos.wiki/images/1558083336117.png)
+  ![1558083336117](images/1558083336117.png)
 
   - Seleccionar rótulo y escribir título:
 
-  ![1558083588308](../../../../../OneDrive%20-%20Universidad%20Polit%C3%A9cnica%20de%20Madrid/_Escritorio-T/Docencia/TFT/Trabajos_Fin_Titulacion_Alumnos.wiki/images/1558083588308.png)
+  ![1558083588308](images/1558083588308.png)
 
 - Insertar referencia de la figura / tabla en el texto:
 
   - Insertar--> Referencia cruzada.
 
-![1558083144778](../../../../../OneDrive%20-%20Universidad%20Polit%C3%A9cnica%20de%20Madrid/_Escritorio-T/Docencia/TFT/Trabajos_Fin_Titulacion_Alumnos.wiki/images/1558083144778.png)
+![1558083144778](images/1558083144778.png)
 
 ## Insertar salto de sección en página impar
 
 - Seleccionar el final del texto de un capítulo / sección.
 - Insertar salto de sección en página impar (diferente a un salto de página).
 
-![1558097515457](../../../../../OneDrive%20-%20Universidad%20Polit%C3%A9cnica%20de%20Madrid/_Escritorio-T/Docencia/TFT/Trabajos_Fin_Titulacion_Alumnos.wiki/images/1558097515457.png)
+![1558097515457](images/1558097515457.png)
 
